@@ -1,0 +1,4 @@
+interface:
+  display_name: "Commit Message"
+  short_description: "Write Conventional Commit and PR wording"
+  default_prompt: "Use $commit-message to inspect my changes and suggest a Conventional Commit message with a concise PR title and description."

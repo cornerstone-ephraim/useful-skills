@@ -1,0 +1,4 @@
+interface:
+  display_name: "Try Zya"
+  short_description: "Design expressive, purposeful motion systems"
+  default_prompt: "Use $try-zya to give this interface an original, editorial motion treatment."

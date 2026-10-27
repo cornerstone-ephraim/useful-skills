@@ -1,0 +1,4 @@
+interface:
+  display_name: "Improve PageSpeed"
+  short_description: "Audit and fix PageSpeed and Lighthouse findings"
+  default_prompt: "Use $improve-pagespeed to inspect these PageSpeed results, map failures to the codebase, implement safe fixes, and validate the outcome."

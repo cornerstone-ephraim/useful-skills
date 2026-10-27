@@ -1,0 +1,4 @@
+interface:
+  display_name: "A11Y"
+  short_description: "Audit and improve accessible web experiences"
+  default_prompt: "Use $a11y to audit this interface and propose accessible fixes."

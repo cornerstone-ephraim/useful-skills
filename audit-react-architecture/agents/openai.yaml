@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audit React Architecture"
+  short_description: "Audit and structure scalable React projects"
+  default_prompt: "Use $audit-react-architecture to audit this project and propose a prioritized architecture plan."

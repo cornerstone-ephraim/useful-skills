@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Audit"
+  short_description: "Evidence-first audits for coherent interfaces"
+  default_prompt: "Use $ui-audit to audit this product surface and prioritize supported UI improvements."
